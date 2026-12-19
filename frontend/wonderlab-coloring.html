@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Magic Colors · Wonderly</title>
+
+    <link rel="stylesheet" href="/wonderlab-coloring.css?v=11">
+    <script src="/wonderlab-coloring.js?v=11" defer></script>
+</head>
+
+<body>
+
+    <header class="mc-nav">
+
+        <a class="mc-brand" href="index.html">
+            <span>w</span> wonderly<b>.</b>
+        </a>
+
+        <nav class="mc-navigation">
+            <a class="mc-back" href="wonderlab.html">
+                ← Back to WonderLab
+            </a>
+
+            <a class="mc-back" href="index.html">
+                🏠 Home
+            </a>
+        </nav>
+
+    </header>
+
+    <main class="mc-shell">
+
+        <section class="mc-hero">
+
+            <div>
+                <p class="mc-kicker">🎨 Magic Colors</p>
+
+                <h1>
+                    Make your drawing<br>
+                    <em>come to life!</em>
+                </h1>
+
+                <p>
+                    Draw something on paper, then upload a picture
+                    or show it to the camera.
+                    Join Bibi for a magical color quiz!
+                </p>
+            </div>
+
+            <img
+                src="wonderlab-assets/rainbow.webp"
+                alt="Bibi the friendly rainbow robot"
+            >
+
+        </section>
+
+        <section class="mc-board">
+
+            <div class="mc-instructions">
+
+                <h2>Your drawing</h2>
+
+                <p>Upload your drawing or show it to the camera.</p>
+
+                <div class="mc-camera-actions">
+
+                    <button id="mc-enable" class="mc-primary">
+                        Enable camera
+                    </button>
+
+                    <button id="mc-record" class="mc-primary" disabled>
+                        Record 3-second video
+                    </button>
+
+                    <button id="mc-stop" class="mc-secondary" disabled>
+                        Stop camera
+                    </button>
+
+                </div>
+
+                <label class="mc-primary" for="mc-file">
+                    Choose picture or video
+                </label>
+
+                <input
+                    id="mc-file"
+                    type="file"
+                    accept="image/*,video/*"
+                    class="mc-hidden-input"
+                >
+
+                <p class="mc-note">
+                    Use a clear drawing on white paper.
+                    Ask a grown-up before using the camera.
+                </p>
+
+                <p id="mc-status" role="status" aria-live="polite"></p>
+
+                <button id="mc-retry" class="mc-secondary" hidden>
+                    Open quiz again
+                </button>
+
+            </div>
+
+            <div class="mc-preview">
+
+                <video
+                    id="mc-camera"
+                    autoplay
+                    muted
+                    playsinline
+                    hidden
+                ></video>
+
+                <video
+                    id="mc-video"
+                    controls
+                    playsinline
+                    hidden
+                ></video>
+
+                <img
+                    id="mc-preview"
+                    alt="Your uploaded drawing"
+                    hidden
+                >
+
+                <div id="mc-empty">
+                    <span>📷</span>
+                    <p>Show us your drawing!</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <dialog id="mc-quiz" aria-labelledby="mc-title">
+
+        <div class="mc-dialog-head">
+
+            <div>
+                <p class="mc-kicker">✨ Color challenge</p>
+
+                <h2 id="mc-title">
+                    Which picture is right?
+                </h2>
+            </div>
+
+            <button
+                id="mc-close"
+                class="mc-close"
+                aria-label="Close quiz"
+            >
+                ×
+            </button>
+
+        </div>
+
+        <p id="mc-question"></p>
+
+        <div class="mc-options" id="mc-options"></div>
+
+        <div
+            id="mc-feedback"
+            role="status"
+            aria-live="polite"
+            class="mc-feedback"
+        >
+            Choose a picture!
+        </div>
+
+        <div class="mc-quiz-actions">
+
+            <button id="mc-next" class="mc-primary" hidden>
+                Draw something new →
+            </button>
+
+            <a class="mc-back" href="wonderlab.html">
+                ← Back to WonderLab
+            </a>
+
+            <a class="mc-back" href="index.html">
+                🏠 Home
+            </a>
+
+        </div>
+
+    </dialog>
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+.venv_color/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Model weights
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.bin
+
+# Generated results
+coloring_results/
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Hugging Face model cache
+hf_cache/

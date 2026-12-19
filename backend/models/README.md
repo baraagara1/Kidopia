@@ -1,0 +1,1 @@
+Place your trained ST-GCN checkpoint (.pth) and its matching MMAction2 config (.py) here, including any referenced base config files. Verify class order before using the adapter. No weights are included in this starter.

@@ -1,0 +1,22 @@
+Magic Colors — offline coloring game (v2)
+1. Extract this archive directly into the existing Wonderly frontend directory.
+   Replace wonderlab-coloring.html if Windows asks.
+   Existing WonderLab camera/drawing scripts do not need to change.
+2. Start the normal frontend server. For example, from frontend:
+   python -m http.server 5500
+3. Open http://localhost:5500/wonderlab-coloring.html
+4. On the game menu, add a third game card linking to wonderlab-coloring.html.
+   Example: <a class="primary" href="wonderlab-coloring.html">🎨 Magic Colors</a>
+   The new page's Back to games link currently targets index.html.
+   Change it if your games menu has another filename.
+5. For upload demo, download one of the six black-and-white practice PNGs
+   from the page, click Choose image, upload that exact PNG and click
+   Create coloring quiz. The saved matching results are then loaded.
+   You can alternatively select a practice card directly.
+6. This is an offline demo, not arbitrary-image inference.
+   Unknown or changed uploads are rejected rather than silently showing
+   another drawing's images. No backend, API key or GPU is needed.
+7. Asset provenance: house uses prior ControlNet outputs, with a reconstructed
+   sketch and HSV-modified wrong output. Apple, banana, carrot, strawberry
+   and sunflower are handcrafted practice sets, not ControlNet predictions.
+   Replace them with verified model-generated assets if required by your course.

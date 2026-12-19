@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WonderLab · Wonderly</title><link rel="stylesheet" href="wonderlab.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-w">w</span> wonderly<span class="dot">.</span></a><a class="back" href="index.html">‹ Home</a></header>
+<main class="shell">
+<section class="lab-hero"><div class="hero-copy"><span class="kicker">🎨 WonderLab</span><h1>Draw it.<br><em>Make magic!</em></h1><p>With a pencil and a little color, bring magical worlds to life.</p><a class="primary" href="#adventures">Find your adventure ↓</a></div><img src="wonderlab-assets/rainbow.webp" alt="Bibi the robot and the rainbow machine"></section>
+<section class="map-section" id="adventures">
+<div class="map-heading"><div><h2>Choose your adventure</h2><p id="map-progress">Loading your worlds…</p></div><div class="mode"><button id="camera-mode" type="button">Camera play</button><button id="demo-mode" type="button">Developer demo</button></div></div>
+<div id="demo-note" class="notice" hidden>Demo only: simulate correct or incorrect drawing results. Progress is separate from camera play.</div>
+<div id="map-error" role="alert"></div><div class="world-grid" id="worlds"></div>
+</section>
+</main><footer>Made for little artists 💜</footer>
+<script src="wonderlab.js"></script><script src="wonderlab-map.js"></script>
+</body></html>

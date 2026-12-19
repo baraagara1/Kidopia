@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Motion Quest – Level</title><link rel="stylesheet" href="quest.css?v=3"></head>
+<body class="play-page"><header class="topbar"><a class="brand" href="index.html"><span class="brand-icon">w</span> wonderly<span class="dot">.</span></a><a id="map-back" class="home-link" href="motion-quest.html">‹ Adventure map</a></header>
+<main class="shell">
+<section id="level-banner" class="level-banner"><div class="level-banner-art" id="level-banner-art"></div><div class="level-banner-copy"><div class="level-kicker" id="level-kicker">Your adventure</div><h1 id="mission-title">Loading adventure…</h1><p id="story"></p><div id="topic" class="topic"></div></div></section>
+<div id="load-error" class="error" role="alert"></div>
+<section id="game" hidden>
+<div class="progress-row"><div><h2>Complete your mission</h2><p id="progress-label">0 of 3 tasks</p></div><span id="mode-tag" class="mode-tag"></span></div><div id="steps" class="steps" aria-label="Mission progress"></div>
+<div id="play-area" class="game-grid">
+<article class="instruction"><div class="speaker"><img id="guide" class="guide" src="move.webp" alt="Your adventure guide"><div><span class="small-label">Your next action</span><h2 id="action-name">Get ready!</h2></div></div><p class="instruction-prompt" id="prompt"></p>
+<div class="action-demo" id="action-demo" aria-hidden="true">👏</div>
+<div class="story-collection" id="story-collection" aria-label="Your discoveries"></div><div id="feedback" class="feedback" role="status" aria-live="polite">Show your movement when you're ready!</div><small id="feedback-source" hidden></small></article>
+<article class="camera-panel"><div id="demo-controls" hidden><h3>Developer practice</h3><p>Choose a simulated model output to test the mission.</p><div class="demo-controls"><button data-action="clapping">👏 Clap</button><button data-action="jumping_jacks">⭐ Jumping jack</button><button data-action="squatting">🧎 Squat</button><button data-action="uncertain" class="secondary">Uncertain</button></div></div>
+<div id="camera-controls" hidden><h3>Show your move!</h3><p>Ask a grown-up first. Clear some space and keep your whole body in view.</p><div class="camera-frame"><video id="preview" autoplay playsinline muted></video><div id="camera-placeholder" class="camera-placeholder">📷<span>Camera is off</span></div></div>
+<div class="camera-actions"><button id="enable-camera">Enable camera</button><button id="capture" disabled>Record 3-second attempt</button><button id="stop-camera" class="secondary">Stop camera</button></div>
+<label class="file-label">
+    Upload your video
+    <input id="clip" type="file" accept="video/*">
+</label>
+
+<section id="attempt-preview-section" hidden>
+
+    <h3>🎬 Your movement</h3>
+
+    <video
+        id="attempt-preview"
+        controls
+        playsinline
+    ></video>
+
+</section></div></article>
+</div>
+<section id="reward" class="reward" hidden><div class="reward-art" id="reward-art"></div><div class="reward-copy"><div class="reward-star">⭐</div><div class="level-kicker">Wonder discovered!</div><h2>Level complete!</h2><p id="reward-message"></p><div class="fact-card"><h3 id="fact-heading">Did you know?</h3><p id="fact"></p></div><div class="reward-actions"><a id="next-level" class="primary-link" href="motion-quest.html">Next adventure</a><a id="return-map" class="secondary-link" href="motion-quest.html">Adventure map</a></div></div></section>
+</section></main>
+<dialog id="task-celebration" class="celebration" aria-labelledby="celebration-title" aria-describedby="celebration-story">
+  <div class="celebration-art" id="celebration-art"><div class="celebration-sparkles" aria-hidden="true">✦　✧　★　✦　✧</div><div class="celebration-treasure" id="celebration-icon"></div></div>
+  <div class="celebration-body"><div class="celebration-label" id="celebration-label">Discovery unlocked!</div><h2 id="celebration-title"></h2><p id="celebration-story"></p><div id="celebration-fact" class="celebration-fact" hidden><strong>Did you know?</strong><p id="celebration-fact-text"></p></div><div class="celebration-progress" id="celebration-progress"></div><p id="celebration-feedback" class="celebration-feedback"></p><button id="continue-story" class="continue-story" autofocus>Continue adventure →</button></div>
+</dialog>
+<script src="quest.js"></script><script src="quest-level.js?v=5"></script></body></html>
+<script src="quest.js"></script>
+<script src="quest-level.js?v=12"></script>

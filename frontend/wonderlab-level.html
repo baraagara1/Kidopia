@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WonderLab Adventure · Wonderly</title><link rel="stylesheet" href="wonderlab.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-w">w</span> wonderly<span class="dot">.</span></a><a class="back" id="map-link" href="wonderlab.html">‹ Adventure map</a></header>
+<main class="shell">
+<div id="error" role="alert"></div>
+<section id="game" hidden>
+<div class="game-title"><div><span class="kicker" id="world-kicker"></span><h1 id="world-title"></h1><p id="story"></p></div><div class="progress-pill" id="progress"></div></div>
+<div class="story-stage" id="stage">
+<img id="scene" alt="Your magical adventure">
+<div class="scene-gradient"></div>
+<div id="stage-text" class="stage-text"></div>
+<div class="treasure-row" id="treasures"></div>
+</div>
+<div class="play-grid" id="play-grid">
+<article class="task-card"><div class="task-head"><span class="kicker">Your drawing challenge</span><h2 id="task-title"></h2><p>Draw it on paper, color it, then show it to the camera.</p></div>
+<div class="drawing-target" hidden style="display:none!important;"><div id="target-icon" class="target-icon"></div><div class="swatch" id="swatch"></div><span id="color-label"></span></div>
+<div class="tip"><span>💡</span><div>Use one main color and keep the drawing inside the frame.</div></div>
+<div id="feedback" class="feedback" role="status" aria-live="polite">Ready when you are, little artist!</div></article><section id="help-panel" class="learning-help" hidden>
+
+    <h3>Let's learn together! 💜</h3>
+
+    <p>Here is what we were looking for:</p>
+
+    <div id="help-icon"></div>
+
+    <h2 id="help-object"></h2>
+
+    <p id="help-explanation"></p>
+
+    <div id="help-color"></div>
+
+    <p id="help-color-name"></p>
+
+    <p>Try drawing it now that you've seen an example!</p>
+
+    <button
+        id="continue-with-help"
+        class="secondary"
+        type="button"
+    >
+        Continue with help →
+    </button>
+
+</section>
+<article class="camera-card" id="camera-card"><h2>Show your masterpiece</h2><p>Ask a grown-up before using the camera.</p>
+<div id="camera-box" class="camera-frame"><video id="preview" autoplay playsinline muted></video><div id="camera-placeholder"><span>📸</span>Camera is off</div><div class="paper-guide" id="paper-guide" hidden><span>Hold your drawing here</span></div><div class="record-label" id="record-label" hidden>● Recording…</div></div>
+<div class="controls"><button class="primary" id="enable">Enable camera</button><button class="primary coral" id="record" disabled>Record 3-second video</button><button class="secondary" id="stop" disabled>Stop camera</button></div>
+<label class="upload">
+    Or upload a drawing picture or short video
+    <input
+        id="clip"
+        type="file"
+        accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime"
+    >
+</label>
+<section id="drawing-preview" class="masterpiece" hidden>
+
+    <h3>🎨 Your masterpiece!</h3>
+
+    <img
+        id="uploaded-image"
+        alt="Your submitted drawing"
+        hidden
+    >
+
+    <video
+        id="uploaded-video"
+        controls
+        playsinline
+        preload="metadata"
+        hidden
+    ></video>
+
+</section>
+</article>
+<article class="camera-card" id="demo-card" hidden><h2>Developer demo</h2><p>Simulated results only — the AI is not called.</p><div class="demo-buttons"><button class="primary" data-result="correct">Simulate correct drawing</button><button class="secondary" data-result="wrong_color">Wrong color</button><button class="secondary" data-result="wrong_object">Wrong object</button><button class="secondary" data-result="uncertain">Uncertain</button></div></article>
+</div>
+<div id="final-card" class="final-card" hidden><span class="final-icon">🏆</span><h2>Adventure complete!</h2><p id="final-story"></p><div class="fact"><strong>Did you know?</strong><p id="fact"></p></div><div class="controls"><a class="primary" id="next-link" href="wonderlab.html">Next adventure →</a><a class="primary" href="wonderlab-coloring.html">
+    🎨 Play Coloring Quiz
+</a></div></div>
+</section>
+</main>
+<dialog id="celebration"><div class="celebrate-top" id="celebrate-top"><span id="reward-icon"></span></div><div class="celebrate-body"><span class="kicker" id="reward-label">Magic unlocked!</span><h2 id="reward-title"></h2><p id="reward-message"></p><div class="fact" id="reward-fact" hidden><strong>Did you know?</strong><p id="reward-fact-text"></p></div><button class="primary" id="continue" autofocus>Continue adventure →</button></div></dialog>
+<script src="wonderlab.js"></script>
+<script src="wonderlab-level.js?v=6"></script>
+</body></html>
