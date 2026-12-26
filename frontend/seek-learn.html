@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Seek & Learn · Wonderly</title>
+<link rel="stylesheet" href="wonderlab.css"><link rel="stylesheet" href="kidopia.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-w">w</span> wonderly<span class="dot">.</span></a><a class="back" id="back" href="index.html">‹ Home</a></header>
+<main class="shell">
+<div id="error" role="alert"></div>
+
+<section id="lessons-view">
+  <div class="game-title"><div><span class="kicker">🔬 Seek & Learn</span><h1>Find it. Snap it. <em style="font-style:normal;color:#8758cd">Learn why!</em></h1>
+  <p>Choose a science lesson. Kidopia gives you missions: find an object at home, take a photo, and the AI tells you why it works.</p></div></div>
+  <div class="card-grid" id="lessons"><p class="busy">Loading the lessons…</p></div>
+</section>
+
+<section id="game" hidden>
+  <div class="game-title"><div><span class="kicker" id="lesson-title"></span><p id="lesson-intro"></p></div><div class="progress-pill" id="progress"></div></div>
+  <div class="play-grid">
+    <article class="task-card">
+      <span class="kicker">Your mission</span>
+      <div class="big-mission" id="mission"></div>
+      <div class="tip"><span>💡</span><div>One object, close to the camera, on a plain background, with good light.</div></div>
+      <div id="feedback" class="feedback" role="status" aria-live="polite">Find an object and take a photo!</div>
+      <div id="hint" class="tip" hidden><span>🧭</span><div id="hint-text"></div></div>
+      <div id="experiment" hidden>
+        <p style="font-weight:800;margin-top:14px">🥣 Experiment! Put it in a bowl of water. What happened?</p>
+        <div class="controls"><button class="secondary" data-floated="true">It floated</button><button class="secondary" data-floated="false">It sank</button><button class="secondary" id="skip-exp">Skip</button></div>
+      </div>
+      <div class="controls"><button class="primary" id="next" hidden>Next mission →</button></div>
+      <p class="ai-note">Kidopia uses an online AI to look at your photo: show only objects, never faces.</p>
+    </article>
+    <article class="camera-card">
+      <h2>📸 Show me!</h2><p>Take a photo of your object, or choose a picture.</p>
+      <label class="upload">Photo of your object<input id="photo" type="file" accept="image/jpeg,image/png,image/webp" capture="environment"></label>
+      <div class="photo-box" id="photo-box"><span>No photo yet</span></div>
+      <div id="seen"></div>
+      <div class="choices" id="choices"></div>
+    </article>
+  </div>
+</section>
+
+<section id="final" class="final-card" hidden>
+  <span class="final-icon">🏆</span><h2>Lesson complete!</h2><p id="score" style="font-weight:800"></p>
+  <div class="fact"><strong>What we learned</strong><p id="conclusion"></p></div>
+  <div class="controls"><button class="primary" id="other">Choose another lesson</button></div>
+</section>
+</main><footer>Made for little scientists 💜 · Objective 1 — Eya Riahi</footer>
+<script src="seek-learn.js"></script>
+</body></html>

@@ -31,3 +31,9 @@ coloring_results/
 Thumbs.db
 # Hugging Face model cache
 hf_cache/
+
+# Puter auth token (Seek & Learn / Creature Lab) - never push it
+backend/puter_token.txt
+backend/gemini_key.txt
+backend/colab_url.txt
+backend/openai_key.txt
