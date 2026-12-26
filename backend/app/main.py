@@ -123,6 +123,10 @@ def attempt(sid: str, clip: UploadFile = File(...)):
     return evaluate(sid, action, confidence, "stgcn")
 from app.magic_colors import router as magic_colors_router
 app.include_router(wonderlab_router)
+from app.seek_learn import router as seek_learn_router        # Eya Riahi, Objective 1
+from app.creature_lab import router as creature_lab_router    # Eya Riahi, Objective 2
+app.include_router(seek_learn_router)
+app.include_router(creature_lab_router)
 
 frontend = Path(__file__).resolve().parents[2] / "frontend"
 
